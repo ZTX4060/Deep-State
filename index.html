@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Deep state</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=BBH+Bartle&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <section id="nav" class="navigation">
+        <h1><span class="our-text">OUR</span> <span class="deep-state-text">DEEP STATE</span></h1>
+        <div class="hamburger" onclick="toggleMenu()">
+            <svg xmlns="http://www.w3.org/2000/svg" height="30px" viewBox="0 -960 960 960" width="30px" fill="black"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg>
+        </div>
+        <ul class="nav-links">
+            <li class="dropdown" style="margin-right: 20px;">
+                <a href="#" class="dropbtn" aria-label="Language">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"><path d="m476-80 182-480h84L924-80h-84l-43-122H603L560-80h-84ZM160-200l-56-56 202-202q-35-35-63.5-80T190-640h84q20 39 40 68t48 58q33-33 68.5-92.5T484-720H40v-80h280v-80h80v80h280v80H564q-21 72-63 148t-83 116l96 98-30 82-122-125-202 201Zm468-72h144l-72-204-72 204Z"/></svg>
+                </a>
+                <div class="dropdown-content">
+                    <a href="#" onclick="changeLanguage('en')">English</a>
+                    <a href="#" onclick="changeLanguage('zh')">Mandarin Chinese</a>
+                    <a href="#" onclick="changeLanguage('hi')">Hindi</a>
+                    <a href="#" onclick="changeLanguage('es')">Spanish</a>
+                    <a href="#" onclick="changeLanguage('fr')">French</a>
+                    <a href="#" onclick="changeLanguage('ar')">Arabic</a>
+                    <a href="#" onclick="changeLanguage('bn')">Bengali</a>
+                    <a href="#" onclick="changeLanguage('pt')">Portuguese</a>
+                    <a href="#" onclick="changeLanguage('ru')">Russian</a>
+                    <a href="#" onclick="changeLanguage('ur')">Urdu</a>
+                    <a href="#" onclick="changeLanguage('id')">Indonesian</a>
+                    <a href="#" onclick="changeLanguage('de')">German</a>
+                    <a href="#" onclick="changeLanguage('ja')">Japanese</a>
+                </div>
+            </li>
+            <li><a href="index.html" data-i18n="home">Home</a></li>
+            <li><a href="#why-our-deep-state" data-i18n="deepStateCountry">Deep state country</a></li>
+        </ul>
+    </section>
+
+    <section class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title" data-i18n="heroTitle">UNVEILING THE SHADOWS</h1>
+            <p class="hero-subtitle" data-i18n="heroSubtitle">Understanding the hidden mechanisms of power.</p>
+            <a href="#what-is" class="cta-button" data-i18n="explore">Explore</a>
+        </div>
+    </section>
+
+    <section id="what-is" class="content-section reveal">
+        <div class="content-container">
+            <h2 data-i18n="whatIsDeepState"><i class="fa-solid fa-eye" style="color: var(--primary-red); margin-right: 15px;"></i>What is the Deep State?</h2>
+            <p data-i18n="deepStateDef1">
+                The term "Deep State" refers to a clandestine network of members within the government, military, and intelligence agencies who operate independently of the elected leadership. It suggests a hidden power structure that influences state policy without public accountability or democratic oversight.
+            </p>
+            <p data-i18n="deepStateDef2">
+                Beyond a mere conspiracy theory, the concept describes the entrenched bureaucracy and unelected officials who maintain continuity of government policy, often resisting change mandated by elected representatives. It is the "State within a State," where the true levers of power—security, intelligence, and finance—are pulled away from the public eye.
+            </p>
+        </div>
+    </section>
+
+    <section class="indicators-section reveal">
+        <div class="content-container">
+            <h2 data-i18n="indicatorsTitle"><i class="fa-solid fa-magnifying-glass-chart" style="color: var(--primary-red); margin-right: 15px;"></i>Deep State Indicators</h2>
+            <div class="indicators-grid">
+                <div class="indicator-card">
+                    <i class="fa-solid fa-user-secret"></i>
+                    <h3 data-i18n="ind1Title">Lack of Accountability</h3>
+                    <p data-i18n="ind1Desc">Key decisions are made by unelected officials who are not answerable to the public.</p>
+                </div>
+                <div class="indicator-card">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <h3 data-i18n="ind2Title">National Security Secrecy</h3>
+                    <p data-i18n="ind2Desc">"National Security" is habitually used as a shield to hide operations and budgets from scrutiny.</p>
+                </div>
+                <div class="indicator-card">
+                    <i class="fa-solid fa-scale-unbalanced"></i>
+                    <h3 data-i18n="ind3Title">Judicial Manipulation</h3>
+                    <p data-i18n="ind3Desc">The legal system is used as a tool to protect the network and silence opposition.</p>
+                </div>
+                <div class="indicator-card">
+                    <i class="fa-solid fa-money-bill-transfer"></i>
+                    <h3 data-i18n="ind4Title">Economic Control</h3>
+                    <p data-i18n="ind4Desc">A symbiotic relationship between state power and oligarchic wealth, controlling national resources.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section alt-bg reveal">
+        <div class="content-container">
+            <h2 id="why-our-deep-state" data-i18n="whyOurDeepState"><i class="fa-solid fa-fingerprint" style="color: var(--primary-red); margin-right: 15px;"></i>Why "OUR DEEP STATE"?</h2>
+            <p data-i18n="whyOurDeepStateDesc1">
+                The title "OUR DEEP STATE" is not an admission of ownership, but a call to awareness. It signifies that this phenomenon is not just an abstract concept happening "elsewhere," but a reality that affects our daily lives, our economy, and our future.
+            </p>
+            <p data-i18n="whyOurDeepStateDesc2">
+                It reflects the collective burden of a nation where the citizens are often spectators to the decisions that shape their destiny. By naming it, we claim the right to understand it, critique it, and ultimately, dismantle the opaque structures that hinder true democratic progress.
+            </p>
+        </div>
+    </section>
+
+    <section class="content-section reveal">
+        <div class="content-container">
+            <h2 data-i18n="algeriaTitle"><i class="fa-solid fa-flag" style="color: var(--primary-red); margin-right: 15px;"></i>Algeria: The Archetype</h2>
+            <p data-i18n="algeriaDesc1">
+                This platform focuses specifically on <strong>Algeria</strong> as a prime example of how such a system can become entrenched. In Algeria, the complex interplay between the military, intelligence services, and political elites has historically created a parallel structure of power—often referred to as "Le Pouvoir"—that operates behind the scenes of the visible government.
+            </p>
+            <p data-i18n="algeriaDesc2">
+                <strong>Historical Roots:</strong> Forged during the War of Independence, the military's dominance was cemented early on. The intelligence services (DRS) became the "spine" of the regime, infiltrating every aspect of political and social life.
+            </p>
+            <p data-i18n="algeriaDesc3">
+                <strong>The Facade of Democracy:</strong> While presidents and ministers come and go, the core decision-making power remains with the "décideurs" (the deciders) in the shadows. The 2019 Hirak movement exposed this rift, as millions marched not just against a president, but against the entire system of "Le Pouvoir."
+            </p>
+            <p data-i18n="algeriaDesc4">
+                By examining the Algerian context, we aim to understand the broader implications of deep state structures and their impact on governance, democracy, and the will of the people.
+            </p>
+        </div>
+        <div class="image-container">
+            <img src="deepstate_algeria.jpg" alt="Deep State Algeria">
+            <img src="deepstate-ex1.jpg" alt="Deep State Example 1">
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-google-plus-g"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+            <ul class="footer-nav">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">News</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">Our Team</a></li>
+            </ul>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright @ WebWeave Designed by Gemini Developed By Zakaria</p>
+        </div>
+    </footer>
+
+    <script src="trans.js?v=2"></script>
+    <script src="script.js"></script>
+</body>
+</html>
